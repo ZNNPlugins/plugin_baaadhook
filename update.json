@@ -1,0 +1,27 @@
+{
+  "changelog": "https://raw.githubusercontent.com/ZNNPlugins/plugin_baaadhook/refs/heads/update/changelog.md",
+  "libUrl": {
+    "arm64-v8a": {
+      "inline": "https://github.com/ZNNPlugins/plugin_baaadhook/releases/download/v0.1.0/libinline_baaadhook-arm64-v8a.so",
+      "plt": "https://github.com/ZNNPlugins/plugin_baaadhook/releases/download/v0.1.0/libplt_baaadhook-arm64-v8a.so"
+    },
+    "armeabi-v7a": {
+      "inline": "https://github.com/ZNNPlugins/plugin_baaadhook/releases/download/v0.1.0/libinline_baaadhook-armeabi-v7a.so",
+      "plt": "https://github.com/ZNNPlugins/plugin_baaadhook/releases/download/v0.1.0/libplt_baaadhook-armeabi-v7a.so"
+    },
+    "riscv64": {
+      "inline": "https://github.com/ZNNPlugins/plugin_baaadhook/releases/download/v0.1.0/libinline_baaadhook-riscv64.so",
+      "plt": "https://github.com/ZNNPlugins/plugin_baaadhook/releases/download/v0.1.0/libplt_baaadhook-riscv64.so"
+    },
+    "x86": {
+      "inline": "https://github.com/ZNNPlugins/plugin_baaadhook/releases/download/v0.1.0/libinline_baaadhook-x86.so",
+      "plt": "https://github.com/ZNNPlugins/plugin_baaadhook/releases/download/v0.1.0/libplt_baaadhook-x86.so"
+    },
+    "x86_64": {
+      "inline": "https://github.com/ZNNPlugins/plugin_baaadhook/releases/download/v0.1.0/libinline_baaadhook-x86_64.so",
+      "plt": "https://github.com/ZNNPlugins/plugin_baaadhook/releases/download/v0.1.0/libplt_baaadhook-x86_64.so"
+    }
+  },
+  "version": "v0.1.0",
+  "versionCode": 4
+}
