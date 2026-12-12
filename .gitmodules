@@ -1,0 +1,3 @@
+[submodule "src/external/baaadhook"]
+	path = src/external/baaadhook
+	url = https://github.com/VeryBaaad/BaaadHook.git
